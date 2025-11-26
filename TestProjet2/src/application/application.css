@@ -1,0 +1,26 @@
+/* JavaFX CSS - Leave this comment until you have at least create one rule which uses -fx-Property */
+
+/*changement root node
+ * 
+ */
+.root{
+ 	-fx-background-color : "black"
+}
+.label{
+	-fx-font-size:20;
+	-fx-font-family:"Lucida Console";
+	-fx-text-fill:"white";
+	-fx-alignment:center;
+}
+
+/*
+ * Font partie de la classe label donc ils ont par défaut les
+ * paramètres du dessus
+ */
+#textLabel{
+	
+}
+
+#TitleLabel{
+	-fx-font-size: 60;
+}
